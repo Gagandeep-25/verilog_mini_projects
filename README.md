@@ -1,5 +1,34 @@
 # Verilog Mini Projects
 
+`VERILOG` · `FSM` · `PIPELINING`
+
+Pipeline exercises alongside vending machine, ALU and sequence detector RTL.
+
+## How it works
+
+The three-stage example registers instructions through IF_ID and ID_EX before executing arithmetic. The five-stage example separates EX_MEM and MEM_WB. Simulate the examples individually.
+
+**Instruction memory → IF_ID → ID_EX → Arithmetic**
+
+[Start with the source](Simple_3stage_pipeline.v) · [Related implementation](simple_5_stage_pipeline.v)
+
+## Suggested validation
+
+Execute ADD and SUB on 9 and 4. After pipeline latency expect 13 and 5 respectively. Include dependent instructions to expose hazards.
+
+## Review note
+
+The three-stage SUB case uses addition. Implement subtraction in a separate RTL change and check both operations with unequal operands.
+
+---
+
+[Gagandeep L S](https://github.com/Gagandeep-25) · [Project files](https://github.com/Gagandeep-25/verilog_mini_projects)
+
+---
+
+<details>
+<summary>Original project notes and supporting material</summary>
+
 ## Overview
 
 This repository contains a collection of **Verilog mini projects** demonstrating various digital logic design concepts and implementations. Each project is a standalone design example suitable for learning and FPGA prototyping.
@@ -65,3 +94,5 @@ MIT License
 ## Author
 
 Gagandeep-25
+
+</details>
